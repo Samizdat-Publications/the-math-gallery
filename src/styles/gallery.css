@@ -211,22 +211,17 @@ input:focus-visible {
   pointer-events: auto;
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 6px;
   padding: 7px 11px;
+  max-width: 100%;
   border-radius: 18px;
   background: var(--bg-surface);
   backdrop-filter: var(--blur-glass);
   -webkit-backdrop-filter: var(--blur-glass);
   border: 1px solid var(--border-hairline);
   box-shadow: var(--shadow-glass);
-}
-
-@media (max-width: 1040px) {
-  .exhibit-dock {
-    flex-wrap: wrap;
-  }
 }
 
 .hopf-globe-card {
@@ -362,6 +357,9 @@ input:focus-visible {
 .hud-select-row {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
   gap: 4px;
   padding: 2px;
   border-radius: var(--radius-pill);
@@ -808,6 +806,16 @@ input:focus-visible {
 
   .hud-range {
     width: 88px;
+  }
+
+  .hud-select-row {
+    border-radius: 14px;
+  }
+
+  .hud-chip {
+    height: 26px;
+    padding: 0 8px;
+    font-size: 11px;
   }
 
   .hud-divider {

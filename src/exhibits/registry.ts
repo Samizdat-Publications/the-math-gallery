@@ -1,28 +1,4 @@
-import { createElement, type ComponentType } from 'react';
-import type { ExhibitMeta, ExhibitProps } from './types';
-
-function makeComingSoonStub(title: string, mathTopic: string) {
-  return async (): Promise<{ default: ComponentType<ExhibitProps> }> => ({
-    default: function ExhibitStub() {
-      return createElement(
-        'div',
-        { className: 'stage-loading' },
-        createElement(
-          'div',
-          {
-            style: {
-              fontFamily: 'var(--font-display)',
-              fontSize: 30,
-              color: 'var(--text-primary)',
-            },
-          },
-          title
-        ),
-        createElement('div', null, `${mathTopic} : Coming in Phase 2`)
-      );
-    },
-  });
-}
+import type { ExhibitMeta } from './types';
 
 export const EXHIBITS: ExhibitMeta[] = [
   {
@@ -42,7 +18,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: 'Thomas Banchoff, Beyond the Third Dimension',
       referenceUrl: 'https://www.math.brown.edu/tbanchof/Beyond3d/index.html',
     },
-    loader: makeComingSoonStub('Light Through Four Dimensions', '4D Polytope Hyperplane Sections'),
+    loader: () => import('./four-dimensions/FourDimensionsExhibit'),
   },
   {
     id: 'every-ring-links',
@@ -81,7 +57,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: "Douglas Dunham's Circle Patterns",
       referenceUrl: 'https://www.d.umn.edu/~ddunham/art/circlepatterns/index.html',
     },
-    loader: makeComingSoonStub('The Floor That Goes Forever', 'Poincare Disk Hyperbolic Tessellation'),
+    loader: () => import('./hyperbolic-floor/HyperbolicFloorExhibit'),
   },
   {
     id: 'draw-something-alive',
@@ -100,7 +76,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: "Karl Sims's Reaction-Diffusion Tutorial",
       referenceUrl: 'https://www.karlsims.com/rd.html',
     },
-    loader: makeComingSoonStub('Draw Something Alive', 'Gray-Scott Reaction-Diffusion'),
+    loader: () => import('./reaction-diffusion/ReactionDiffusionExhibit'),
   },
   {
     id: 'a-crystal-that-never-repeats',
@@ -119,7 +95,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: 'Tilings Encyclopedia, Cut and Project',
       referenceUrl: 'https://tilings.math.uni-bielefeld.de/glossary/cut-and-project/',
     },
-    loader: makeComingSoonStub('A Crystal That Never Repeats', 'Aperiodic Penrose P3 Rhomb Tiling'),
+    loader: () => import('./penrose-crystal/PenroseExhibit'),
   },
   {
     id: 'three-destinations',
@@ -138,7 +114,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: 'Fractal Newton Basins',
       referenceUrl: 'https://onlinelibrary.wiley.com/doi/epdf/10.1155/DDNS/2006/28756',
     },
-    loader: makeComingSoonStub('Three Destinations', 'Complex Newton Fractal Basins'),
+    loader: () => import('./newton-basins/NewtonExhibit'),
   },
   {
     id: 'a-garden-of-mirrors',
@@ -157,7 +133,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: "Mumford, Series, and Wright, Indra's Pearls",
       referenceUrl: 'https://www.cambridge.org/core/books/indras-pearls/A0DD7623AEF96D973A0B16CAF90903C1',
     },
-    loader: makeComingSoonStub('A Garden of Mirrors', 'Kleinian Group Limit Sets'),
+    loader: () => import('./kleinian-mirrors/KleinianExhibit'),
   },
   {
     id: 'the-color-of-an-equation',
@@ -176,7 +152,7 @@ export const EXHIBITS: ExhibitMeta[] = [
       referenceLabel: 'Frank Farris, Symmetric Yet Organic',
       referenceUrl: 'https://www.tandfonline.com/doi/full/10.1080/17513472.2013.819314',
     },
-    loader: makeComingSoonStub('The Color of an Equation', 'Complex Domain Coloring'),
+    loader: () => import('./domain-coloring/DomainColoringExhibit'),
   },
 ];
 
