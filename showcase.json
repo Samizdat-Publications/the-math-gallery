@@ -1,0 +1,8 @@
+{
+  "title": "The Math Gallery",
+  "subtitle": "Eight interactive exhibits of moving mathematical geometry",
+  "status": "in-development",
+  "models": [
+    "Gemini"
+  ]
+}

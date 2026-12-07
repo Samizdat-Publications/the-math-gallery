@@ -1,0 +1,32 @@
+:root {
+  --bg-obsidian: #08090c;
+  --bg-surface: rgba(12, 14, 20, 0.74);
+  --bg-surface-strong: rgba(14, 16, 23, 0.9);
+  --bg-pill: rgba(255, 255, 255, 0.055);
+  --bg-pill-hover: rgba(255, 255, 255, 0.11);
+  --bg-pill-active: rgba(226, 189, 118, 0.16);
+
+  --border-hairline: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-gold: rgba(226, 189, 118, 0.45);
+
+  --text-primary: #f3f0e8;
+  --text-secondary: #a8abb8;
+  --text-muted: #6f7484;
+  --accent-gold: #e2bd76;
+  --accent-gold-soft: rgba(226, 189, 118, 0.22);
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-glass: 0 18px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --blur-glass: blur(18px);
+
+  --ease-museum: cubic-bezier(0.22, 1, 0.36, 1);
+}
