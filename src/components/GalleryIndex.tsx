@@ -31,14 +31,23 @@ export function GalleryIndex({
               Eight pieces of moving mathematical geometry. Each exhibit runs directly from its underlying equations and opens onto one gesture that reveals how the structure works.
             </p>
           </div>
-          <button
-            type="button"
-            className="museum-brand-btn museum-plate"
-            onClick={onClose}
-          >
-            <X size={15} />
-            <span>Return to Exhibit</span>
-          </button>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+            <a
+              href="https://samizdatpublications.com/"
+              className="museum-brand-btn museum-plate"
+              style={{ textDecoration: 'none' }}
+            >
+              <span>See my other projects</span>
+            </a>
+            <button
+              type="button"
+              className="museum-brand-btn museum-plate"
+              onClick={onClose}
+            >
+              <X size={15} />
+              <span>Return to Exhibit</span>
+            </button>
+          </div>
         </div>
 
         <div className="gallery-grid">

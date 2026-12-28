@@ -1,8 +1,61 @@
 {
-  "title": "The Math Gallery",
-  "subtitle": "Eight interactive exhibits of moving mathematical geometry",
-  "status": "in-development",
+  "name": "The Math Gallery",
+  "repo": "the-math-gallery",
+  "pitch": "Eight interactive exhibits of moving mathematical geometry, from the Hopf fibration and 4D slices to hyperbolic stained glass.",
+  "status": "v1",
+  "version": "1.0.0",
+  "kind": "simulation",
+  "started": "2026-12-07",
+  "updated": "2026-12-28",
+  "tech": [
+    "TypeScript",
+    "React",
+    "Three.js",
+    "WebGL2"
+  ],
   "models": [
-    "Gemini"
+    "Gemini 4 Neon",
+    "Gemini 4 Carbon"
+  ],
+  "links": {
+    "landing": "https://the-math-gallery.stewartgregerson.workers.dev",
+    "play": "https://the-math-gallery.stewartgregerson.workers.dev",
+    "devlog": ""
+  },
+  "hero": {
+    "gif": "docs/media/hero.gif",
+    "poster": "showcase/poster.png",
+    "clip": "showcase/film.mp4"
+  },
+  "media": {
+    "film": "showcase/film.mp4",
+    "poster": "showcase/poster.png"
+  },
+  "credits": [
+    {
+      "what": "Three.js 3D rendering engine",
+      "who": "Three.js authors",
+      "licence": "MIT"
+    },
+    {
+      "what": "React UI framework",
+      "who": "Meta Open Source",
+      "licence": "MIT"
+    },
+    {
+      "what": "Lucide icon set",
+      "who": "Lucide contributors",
+      "licence": "ISC"
+    },
+    {
+      "what": "Cormorant Garamond, Plus Jakarta Sans, and JetBrains Mono typefaces",
+      "who": "Google Fonts",
+      "licence": "SIL OFL 1.1"
+    },
+    {
+      "what": "Mathematical references (Banchoff, Bielefeld, Dunham, Sims, Mumford/Series/Wright, Farris)",
+      "who": "Linked inside each exhibit's How it works drawer",
+      "licence": ""
+    }
   ]
 }

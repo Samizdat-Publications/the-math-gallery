@@ -33,6 +33,10 @@ export function GalleryShell() {
   const [infoOpen, setInfoOpen] = useState<boolean>(false);
   const [resetToken, setResetToken] = useState<number>(0);
   const [isInteracting, setIsInteracting] = useState<boolean>(false);
+  const cleanCapture = useMemo(() => {
+    if (typeof window === 'undefined') return false;
+    return new URLSearchParams(window.location.search).get('clean') === '1';
+  }, []);
 
   useEffect(() => {
     setPaused(reducedMotion);
@@ -146,7 +150,7 @@ export function GalleryShell() {
   );
 
   return (
-    <div className="gallery-shell">
+    <div className={`gallery-shell${cleanCapture ? ' is-clean-capture' : ''}`}>
       <header className={`museum-topbar${isInteracting ? ' is-receded' : ''}`}>
         <div className="museum-topbar-group">
           <button

@@ -3,3 +3,13 @@ dist/
 .vite/
 *.local
 .DS_Store
+
+.tmp-capture/
+
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example

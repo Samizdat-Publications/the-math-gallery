@@ -41,6 +41,13 @@ input:focus-visible {
   background: var(--bg-obsidian);
 }
 
+.gallery-shell.is-clean-capture .museum-topbar,
+.gallery-shell.is-clean-capture .exhibit-hud,
+.gallery-shell.is-clean-capture .hopf-globe-card,
+.gallery-shell.is-clean-capture .museum-plate {
+  display: none !important;
+}
+
 .exhibit-stage {
   position: absolute;
   inset: 0;

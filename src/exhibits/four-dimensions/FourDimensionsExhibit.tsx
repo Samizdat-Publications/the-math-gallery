@@ -969,6 +969,7 @@ export default function FourDimensionsExhibit({
 
       {/* Quiet Museum Topology Telemetry Plaque */}
       <div
+        className="museum-plate"
         aria-live="off"
         style={{
           position: 'fixed',
