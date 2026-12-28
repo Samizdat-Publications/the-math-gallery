@@ -35,7 +35,7 @@ export function GalleryIndex({
             <a
               href="https://samizdatpublications.com/"
               className="museum-brand-btn museum-plate"
-              style={{ textDecoration: 'none' }}
+              style={{ textDecoration: 'none', color: 'var(--text-primary)' }}
             >
               <span>See my other projects</span>
             </a>
